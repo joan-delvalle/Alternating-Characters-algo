@@ -1,1 +1,1 @@
-# Alternating-Characters-algo
+# Alternating-Characters-algo The function counts consecutive identical characters in the string. Each repeated character needs to be deleted to make the string alternate, so the function returns the total deletions required.
